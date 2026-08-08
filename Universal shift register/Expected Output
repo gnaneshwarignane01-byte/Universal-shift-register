@@ -1,0 +1,7 @@
+Time=0  | Reset=1 | Sel=00 | Parallel=0000 | SR=0 | SL=0 | Q=0000
+Time=10 | Reset=0 | Sel=11 | Parallel=1010 | SR=0 | SL=0 | Q=1010
+Time=20 | Reset=0 | Sel=00 | Parallel=1010 | SR=0 | SL=0 | Q=1010
+Time=30 | Reset=0 | Sel=01 | Parallel=1010 | SR=1 | SL=0 | Q=1101
+Time=40 | Reset=0 | Sel=10 | Parallel=1010 | SR=1 | SL=0 | Q=1010
+Time=50 | Reset=0 | Sel=11 | Parallel=1100 | SR=1 | SL=0 | Q=1100
+Time=60 | Reset=1 | Sel=11 | Parallel=1100 | SR=1 | SL=0 | Q=0000
